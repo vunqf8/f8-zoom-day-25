@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zoom day 25</title>
+    <style>
+      body {
+        margin: 0;
+        background: #fcfcfc;
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .container {
+        background: #fff;
+        padding: 10px 15px;
+        text-align: center;
+      }
+
+      .container ul {
+        list-style: none;
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 20px;
+        padding: 0;
+      }
+
+      li {
+        background: #6693ff;
+        padding: 10px;
+        opacity: 0.5;
+
+        transition: opacity 0.2s ease-in-out;
+      }
+
+      a {
+        text-decoration: none;
+        color: #fff;
+        font-size: 18px;
+      }
+
+      li:hover {
+        opacity: 1;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Practice with DOM</h1>
+      <ul>
+        <li>
+          <a href="./check-all.html" target="_blank">
+            <span class="emoji">✅</span>
+            <span>Check All</span>
+          </a>
+        </li>
+        <li>
+          <a href="./tabs.html" target="_blank">
+            <span class="emoji">📑</span>
+            <span>Tabs</span>
+          </a>
+        </li>
+        <li>
+          <a href="./slideshow.html" target="_blank">
+            <span class="emoji">🖼️</span>
+            <span>Slideshow</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </body>
+</html>

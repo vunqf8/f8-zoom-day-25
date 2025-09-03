@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Slideshow</title>
+    <style>
+      body {
+        margin: 0;
+        background: #fcfcfc;
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .container {
+        position: relative;
+        width: 720px;
+        height: 400px;
+        margin: auto;
+        overflow: hidden;
+        border-radius: 10px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+      }
+
+      .slider {
+        display: flex;
+        transition: transform 0.4s ease;
+      }
+
+      .slideshow-item {
+        min-width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .slideshow-item img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .slide-wrapper {
+        position: relative;
+        width: 100%;
+        overflow: hidden;
+      }
+
+      .slide-content {
+        position: relative;
+      }
+
+      .slide-track {
+        display: flex;
+      }
+
+      .slide-slide {
+        flex: 0 0 auto;
+      }
+
+      button.prev,
+      button.next {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        border: none;
+        outline: none;
+        padding: 10px;
+        color: #fff;
+        background: rgba(0, 0, 0, 0.3);
+        cursor: pointer;
+      }
+
+      button.prev {
+        left: 10px;
+      }
+
+      button.next {
+        right: 10px;
+      }
+
+      .dots {
+        position: absolute;
+        bottom: 10px;
+        width: 100%;
+        text-align: center;
+      }
+
+      .dots span {
+        display: inline-block;
+        width: 10px;
+        height: 10px;
+        margin: 5px;
+        border-radius: 50%;
+        background: #ccc;
+        cursor: pointer;
+        transition: background 0.3s ease-in-out;
+      }
+
+      .dots .active {
+        background: #333;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="slider">
+        <div class="slideshow-item">
+          <img
+            src="https://images.unsplash.com/photo-1542640244-7e672d6cef4e?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            alt="Image 1"
+          />
+        </div>
+        <div class="slideshow-item">
+          <img
+            src="https://images.unsplash.com/photo-1541753236788-b0ac1fc5009d?q=80&w=1412&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            alt="Image 2"
+          />
+        </div>
+        <div class="slideshow-item">
+          <img
+            src="https://images.unsplash.com/photo-1519114056088-b877fe073a5e?q=80&w=1633&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            alt="Image 3"
+          />
+        </div>
+        <div class="slideshow-item">
+          <img
+            src="https://images.unsplash.com/photo-1542690969-5a2050285637?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            alt="Image 4"
+          />
+        </div>
+        <div class="slideshow-item">
+          <img
+            src="https://images.unsplash.com/photo-1542676032-6e468ada2953?q=80&w=1632&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            alt="Image 5"
+          />
+        </div>
+        <div class="slideshow-item">
+          <img
+            src="https://images.unsplash.com/photo-1542810104-c5f07c7357ff?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            alt="Image 6"
+          />
+        </div>
+      </div>
+
+      <button class="prev">‹</button>
+      <button class="next">›</button>
+
+      <div class="dots"></div>
+    </div>
+
+    <!-- JS -->
+    <script src="./slideshow.js"></script>
+  </body>
+</html>
